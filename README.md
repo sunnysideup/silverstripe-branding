@@ -8,11 +8,9 @@
 [![License](https://poser.pugx.org/sunnysideup/branding/license)](https://packagist.org/packages/sunnysideup/branding)
 [![Monthly Downloads](https://poser.pugx.org/sunnysideup/branding/d/monthly)](https://packagist.org/packages/sunnysideup/branding)
 
-## Documentation
+## TL;DR
 
--   [Developer Docs](docs/en/INDEX.md)
--   [User Guide](docs/en/userguide.md)
--   [API Docs](http://docs.ssmods.com/sunnysideup/branding/classes.xhtml)
+Install and love it (or not).
 
 ## Requirements
 
